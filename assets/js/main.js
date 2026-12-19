@@ -101,6 +101,64 @@
     });
   }
 
+  /* ---------- 2026 프로모션 팝업 ---------- */
+  var promoPopup = document.getElementById('promoPopup');
+  var PROMO_HIDE_KEY = 'ansimkeeper_promo_popup_hide_until';
+  function promoTodayKey() {
+    var d = new Date();
+    var m = String(d.getMonth() + 1).padStart(2, '0');
+    var day = String(d.getDate()).padStart(2, '0');
+    return d.getFullYear() + '-' + m + '-' + day;
+  }
+  function promoHiddenToday() {
+    try { return localStorage.getItem(PROMO_HIDE_KEY) === promoTodayKey(); } catch (err) { return false; }
+  }
+  function openPromoPopup() {
+    if (!promoPopup || typeof promoPopup.showModal !== 'function' || promoPopup.open) return;
+    promoPopup.showModal();
+    document.body.classList.add('popup-open');
+    var shell = promoPopup.querySelector('.pp-shell');
+    if (shell && shell.focus) { try { shell.focus({ preventScroll: true }); } catch (err) { shell.focus(); } }
+  }
+  function closePromoPopup(rememberToday) {
+    if (!promoPopup) return;
+    if (rememberToday) {
+      try { localStorage.setItem(PROMO_HIDE_KEY, promoTodayKey()); } catch (err) {}
+    }
+    if (promoPopup.open) promoPopup.close();
+  }
+  if (promoPopup) {
+    promoPopup.addEventListener('close', function () { document.body.classList.remove('popup-open'); });
+    promoPopup.addEventListener('click', function (e) {
+      var contactBtn = e.target.closest ? e.target.closest('.js-promo-contact') : null;
+      if (contactBtn) {
+        e.preventDefault();
+        closePromoPopup(false);
+        var contact = document.getElementById('contact');
+        if (contact) {
+          window.setTimeout(function () {
+            contact.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+            var orgInput = document.getElementById('fOrg');
+            if (orgInput) {
+              window.setTimeout(function () {
+                try { orgInput.focus({ preventScroll: true }); } catch (err) { orgInput.focus(); }
+              }, reduceMotion ? 80 : 700);
+            }
+          }, 70);
+        }
+        return;
+      }
+      if (e.target === promoPopup) closePromoPopup(false);
+    });
+    var promoCloseBtn = document.getElementById('promoClose');
+    var promoLaterBtn = document.getElementById('promoLater');
+    var promoTodayBtn = document.getElementById('promoTodayskip');
+    if (promoCloseBtn) promoCloseBtn.addEventListener('click', function () { closePromoPopup(false); });
+    if (promoLaterBtn) promoLaterBtn.addEventListener('click', function () { closePromoPopup(false); });
+    if (promoTodayBtn) promoTodayBtn.addEventListener('click', function () { closePromoPopup(true); });
+    if (!promoHiddenToday()) window.setTimeout(openPromoPopup, 450);
+  }
+
   /* ---------- Inquiry form → mailto ---------- */
   var form = document.getElementById('inquiryForm');
   var status = document.getElementById('formStatus');
