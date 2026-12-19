@@ -6,14 +6,15 @@
 
 ```
 ai-detector-landing/
-├── index.html                  # 단일 페이지 (히어로 · why · 4단계 식별 · 3종 라인업 · 보안장비 세트 · 시연출장 · 파트너십 · FAQ · 문의)
+├── index.html                  # 단일 페이지 (히어로 · why · 4단계 식별 · 3종 라인업(Gate Pro·Wand AI·시험장 전파차단기) · 보안장비 세트 · 시연출장 · 파트너십 · FAQ · 문의)
 ├── README.md
 ├── assets/
 │   ├── favicon.svg
 │   ├── css/style.css
 │   ├── js/main.js              # 헤더 스크롤, 모바일 메뉴, 스크롤 리빌, 이미지 라이트박스, 문의 메일(mailto) 폼
 │   ├── img/
-│   │   ├── card-gate.jpg / card-fold.jpg / card-wand.jpg   # 3종 라인업 카드 (제안서 p5 이미지 가공)
+│   │   ├── card-gate.jpg / card-wand.jpg   # LINEUP 01·02 카드 (제안서 p5 제품 사진 가공)
+│   │   ├── card-blocker.jpg   # LINEUP 03 시험장 전파차단기 카드 (제안서 p9 보안장비 세트 포스터의 신호차단기 가공)
 │   │   ├── exam-still.jpg      # ‘왜 필요한가’ 시험장 예시 사진 (연출)
 │   │   ├── proposal-p3.jpg     # 최신 3쪽(사용자 친화적) 문서 썸네일 · 라이트박스
 │   │   ├── security-set.jpg    # 제안서 p9 보안장비 세트 포스터
