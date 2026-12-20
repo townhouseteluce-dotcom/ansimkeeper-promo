@@ -37,7 +37,8 @@ ai-detector-landing/
 
 - `<title>`, `<meta name="description">`, `canonical`, Open Graph, Twitter Card
 - JSON-LD `@graph`: Organization · WebSite · Product · Service · FAQPage (FAQ 문구는 화면과 1:1 일치)
-- `canonical` / `og:url` 은 `https://www.ansimkeeper.com/` 기준으로 작성 — 다른 도메인에 올리면 이 두 값과 `og:image` 절대 URL을 실제 도메인으로 바꿔 주세요.
+- `canonical` / `og:url` / `og:image` / JSON-LD URL 은 현재 배포 주소(`https://townhouseteluce-dotcom.github.io/ansimkeeper-promo/`) 기준으로 수정(2026-12-21). 새 도메인을 연결하면 이 값들을 실제 도메인으로 바꿔 주세요. 화면 하단의 공식 웹사이트 문구(`www.ansimkeeper.com`)는 제안서 표지 기준이라 그대로 유지.
+- `sitemap.xml` 추가(2026-12-21). github.io 하위 경로라 루트 `robots.txt`는 둘 수 없음.
 
 ## 문의 폼 동작
 
