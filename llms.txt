@@ -1,0 +1,19 @@
+# 시험장 안심지키미
+
+> 시험장 안심지키미 스마트 AI 탐지기의 원리·3종 라인업·도입 방식·무료 방문 데모를 정리합니다.
+
+- 공식 사이트: https://townhouseteluce-dotcom.github.io/ansimkeeper-promo/
+- 최근 갱신: 2026-12-22
+
+## 블로그·소식 (/ansimkeeper-promo/blog/)
+
+- [블로그·소식](https://townhouseteluce-dotcom.github.io/ansimkeeper-promo/blog/): 시험장 안심지키미 스마트 AI 탐지기의 원리·3종 라인업·도입 방식·무료 방문 데모를 정리합니다.
+- [블로그 태그 전체](https://townhouseteluce-dotcom.github.io/ansimkeeper-promo/blog/tags/): 주제별 태그 허브
+- [시험장 안심지키미 스마트 AI 탐지기 총정리 — 3종 라인업과 도입 방식](https://townhouseteluce-dotcom.github.io/ansimkeeper-promo/blog/ansimkeeper-smart-ai-detector-lineup-2026/): 넥스터·YK법무법인 스마트 AI 탐지기 사업본부의 시험장 안심지키미를 정리했습니다. 생활 금속은 자동 필터링하고 스마트 기기만 선별 탐지하는 4단계 지능형 식별, 분당 40~60명 연속 통과·18~33개 독립 존 LED, Gate Pro·Wand AI·시험장 전파차단기 3종 라인업, 2026 선제적 보급 지원 프로젝트(월 99만 원 풀패키지)와 도입 방식·무료 방문 데모까지 확인했습니다.
+- [시험장 안심지키미 태그 글](https://townhouseteluce-dotcom.github.io/ansimkeeper-promo/blog/tag/ansimkeeper/): 넥스터·YK법무법인 스마트 AI 탐지기 사업본부의 시험장 안심지키미 제품과 도입 방식을 정리한 블로그 글입니다.
+- [스마트 AI 탐지기 태그 글](https://townhouseteluce-dotcom.github.io/ansimkeeper-promo/blog/tag/smart-ai-detector/): 생활 금속은 필터링하고 스마트 기기만 선별 탐지하는 스마트 AI 탐지기의 원리를 정리한 블로그 글입니다.
+- [워크스루 게이트 태그 글](https://townhouseteluce-dotcom.github.io/ansimkeeper-promo/blog/tag/walkthrough-gate/): Gate Pro 등 워크스루 게이트의 통과 속도·독립 존 LED 위치 표시를 정리한 블로그 글입니다.
+- [시험장 전파차단기 태그 글](https://townhouseteluce-dotcom.github.io/ansimkeeper-promo/blog/tag/signal-jammer/): 법 개정 시 도입하는 시험장 전파차단기와 26년도 계약 고객사 무료 설치 조건을 정리한 블로그 글입니다.
+- [무료 방문 데모 태그 글](https://townhouseteluce-dotcom.github.io/ansimkeeper-promo/blog/tag/onsite-demo/): 전국 시연출장·무료 방문 데모 신청과 도입 상담 절차를 정리한 블로그 글입니다.
+- [시험장 보안검색 태그 글](https://townhouseteluce-dotcom.github.io/ansimkeeper-promo/blog/tag/exam-security/): 국가·자격·채용 시험장과 연구소·보안시설의 전자기기 탐지·보안검색 적용 분야를 정리한 블로그 글입니다.
+
